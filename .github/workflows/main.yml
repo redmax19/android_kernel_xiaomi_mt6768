@@ -86,7 +86,7 @@ jobs:
         EOF
 
         cd AnyKernel3
-        zip -r9 "../lancelot KernelSU.zip" * -x .git .github README.md *placeholder
+        zip -r9 "../lancelot Kernel.zip" * -x .git .github README.md *placeholder
 
     - name: Upload AnyKernel package
       uses: actions/upload-artifact@v7
